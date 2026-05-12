@@ -1,0 +1,36 @@
+.filter_products {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 40px 5% 0;
+}
+
+.filter_products .btn {
+  padding: 10px 30px;
+  border-radius: 30px;
+  border: 1px solid var(--accent-color, #d4a373);
+  background: transparent;
+  color: var(--text-color, #333);
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: var(--font-primary, 'Inter', sans-serif);
+}
+
+.filter_products .btn:hover, .filter_products .btn.active {
+  background: var(--accent-color, #d4a373);
+  color: #fff;
+  border-color: var(--accent-color, #d4a373);
+  box-shadow: 0 5px 15px rgba(212, 163, 115, 0.3);
+}
+
+.page-title {
+  text-align: center;
+  margin-top: 40px;
+  font-family: var(--font-heading, 'Playfair Display', serif);
+  font-size: 40px;
+  color: var(--text-color, #333333);
+}

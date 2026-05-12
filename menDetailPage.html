@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Page</title>
+    <link rel="stylesheet" href="css/detail.css">
+</head>
+<body>
+    <div id="detailPage"></div>
+</body>
+<script src="js/men.js"></script>
+<script>
+const urlParams = new URLSearchParams(window.location.search);
+        const myid = parseInt(urlParams.get('id'));
+
+        const data = product.find(item => item.id === myid)
+        const mydiv = document.getElementById('detailPage');
+
+        const details = `
+         <div>
+                <img src="${data.img}" alt="Product 1">
+            </div>
+            <div id="content">
+            <h1>${data.description}</h1>
+            <p>Rs: ${data.price}</p>
+            <button>Buy Now</button>
+        </div>`;
+        mydiv.innerHTML = details;
+
+
+</script>
+</html>
